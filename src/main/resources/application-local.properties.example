@@ -1,0 +1,7 @@
+# Copy to application-local.properties on your computer; never commit the copy.
+spring.datasource.username=YOUR_MYSQL_USERNAME
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+app.jwt.secret=YOUR_BASE64_SECRET
+# Only needed if the database does not contain an admin account:
+ADMIN_EMAIL=YOUR_ADMIN_EMAIL
+ADMIN_PASSWORD=YOUR_ADMIN_PASSWORD
