@@ -2458,7 +2458,55 @@ tbody tr:hover {
     font-size: 24px;
   }
 }
+/* Demo student login */
 
+.demo-login-card {
+  margin-top: 20px;
+  padding: 16px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.demo-login-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e40af;
+  margin: 0 0 8px;
+}
+
+.demo-login-card p {
+  font-size: 13px;
+  color: #475569;
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.demo-login-card .demo-login-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border: 1px solid #2563eb;
+  border-radius: 7px;
+  background: white;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.demo-login-card .demo-login-button:hover:not(:disabled) {
+  background: #2563eb;
+  color: white;
+}
+
+.demo-login-card .demo-login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
 
 
 

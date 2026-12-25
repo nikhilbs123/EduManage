@@ -165,9 +165,10 @@ Create an empty GitHub repository and use the remote commands supplied by GitHub
 Explore the Student Management System through an
 interactive live demonstration.
 
-**Demo student email:** student@edumanage.example
+### Demo Student Credentials
 
-**Password:** Available on request.
+- Email: student@edumanage.example
+- Password: 12345678
 
 **Note:** The live demo is hosted locally using ngrok
 and is available when the host machine is running.

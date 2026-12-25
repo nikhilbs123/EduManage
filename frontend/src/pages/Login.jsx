@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import API from "../api";
 import { useNavigate } from "react-router-dom";
@@ -11,6 +10,21 @@ function Login() {
   const [loading, setLoading] = useState(false);
 
   const navigate = useNavigate();
+
+  // Demo account configuration
+  const demoEmail = import.meta.env.VITE_DEMO_EMAIL;
+  const demoPassword = import.meta.env.VITE_DEMO_PASSWORD;
+
+  const demoEnabled =
+    import.meta.env.MODE === "demo" &&
+    Boolean(demoEmail && demoPassword);
+
+  // Fill demo student credentials
+  const handleDemoLogin = () => {
+    setEmail(demoEmail);
+    setPassword(demoPassword);
+    setError("");
+  };
 
   const handleLogin = async (e) => {
     e.preventDefault();
@@ -60,8 +74,10 @@ function Login() {
         <form onSubmit={handleLogin}>
 
           <label>Email Address</label>
+
           <div className="login-input">
             <Mail size={18} />
+
             <input
               type="email"
               placeholder="Enter your email"
@@ -72,8 +88,10 @@ function Login() {
           </div>
 
           <label>Password</label>
+
           <div className="login-input">
             <Lock size={18} />
+
             <input
               type="password"
               placeholder="Enter your password"
@@ -96,6 +114,37 @@ function Login() {
           </button>
 
         </form>
+
+        {/* Demo student account */}
+
+        {demoEnabled && (
+          <div className="demo-login-card">
+
+            <h3>Try Demo Student Account</h3>
+
+            <p>
+              Explore EduManage using a sample student account.
+            </p>
+
+            <p>
+              <strong>Email:</strong> {demoEmail}
+            </p>
+
+            <p>
+              <strong>Password:</strong> {demoPassword}
+            </p>
+
+            <button
+              type="button"
+              className="demo-login-button"
+              onClick={handleDemoLogin}
+              disabled={loading}
+            >
+              Try Demo
+            </button>
+
+          </div>
+        )}
 
         <p className="login-footer">
           © 2026 EduManage. All rights reserved.
