@@ -157,3 +157,31 @@ Create an empty GitHub repository and use the remote commands supplied by GitHub
 - Departments are generated from student records and are not separate managed entities.
 - Hibernate updates the schema for development; production deployments need migration management, HTTPS, a dedicated DB account, stronger session controls and additional security testing.
 - The source was compiled against the runtime dependencies found in the submitted archive using the Java 21 compiler with Java 17 source/target flags. No fresh Maven run, MySQL integration test or frontend build was completed in the editing environment. Run the checklist on your local computer.
+
+## Live Demo
+
+[Launch EduManage](https://antsy-applicant-unloader.ngrok-free.dev)
+
+Explore the Student Management System through an
+interactive live demonstration.
+
+**Demo student email:** student@edumanage.example
+
+**Password:** Available on request.
+
+**Note:** The live demo is hosted locally using ngrok
+and is available when the host machine is running.
+
+## Application Screenshots
+
+### Login Page
+![Login Page](docs/screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+
+### Student Management
+![Student Management](docs/screenshots/student-management.png)
+
+### Student Dashboard
+![Student Dashboard](docs/screenshots/student-dashboard.png)
